@@ -1,0 +1,11 @@
+﻿Front (Question),Back (Answer),Chapter/Topic
+কম্পিউটার নেটওয়ার্ক বলতে কী বুঝায়?,"হার্ডওয়্যার, সফটওয়্যার ও রিসোর্স শেয়ার করার লক্ষ্যে পরস্পর সংযুক্ত একের অধিক কম্পিউটার নিয়ে গড়ে উঠা সিস্টেম।",Chapter 3-4
+নেটওয়ার্ক প্রোটোকল (Protocol) কী?,নেটওয়ার্কের অধীনস্থ ডিভাইসগুলোর মধ্যে ডিজিটাল ডাটা আদান-প্রদানের জন্য নির্ধারিত নিয়ম-কানুনের সমষ্টি।,Chapter 3-4
+কম্পিউটার নেটওয়ার্কের প্রধান সংস্থাগুলো কী কী?,"IEEE (Institute of Electrical and Electronics Engineers), ISO, ITU, IETF ইত্যাদি।",Chapter 3-4
+OSI মডেলের পূর্ণরূপ কী?,Open Systems Interconnection reference model।,Chapter 3-4
+OSI মডেলে মোট কয়টি লেয়ার বা স্তর রয়েছে?,"৭টি স্তর (Physical, Data Link, Network, Transport, Session, Presentation, Application)।",Chapter 3-4
+TCP/IP মডেলের প্রধান ৪টি স্তর কী কী?,"Network Access, Internet, Transport, এবং Application Layer।",Chapter 3-4
+OSI ও TCP/IP মডেলের মধ্যে প্রধান পার্থক্য কী?,"OSI একটি ৭ স্তরের তাত্ত্বিক মডেল, আর TCP/IP একটি ৪ স্তরের ব্যবহারিক প্রোটোকল স্যুট।",Chapter 3-4
+ইথারনেট (Ethernet) কোন স্ট্যান্ডার্ডের অন্তর্ভুক্ত?,IEEE 802.3 স্ট্যান্ডার্ড।,Chapter 3-4
+কমিউনিকেশন সিনক্রোনাইজেশন কী?,প্রেরক ও প্রাপক ডিভাইসের মধ্যে ডাটা আদান-প্রদানের সময় ও গতির মিল বজায় রাখার প্রক্রিয়া।,Chapter 3-4
+নেটওয়ার্ক ইন্টারওপারেবিলিটি (Interoperability) বলতে কী বুঝায়?,ভিন্ন ভিন্ন প্রস্তুতকারক প্রতিষ্ঠানের তৈরি ডিভাইস ও প্রোটোকল যেন একসাথে নিরবচ্ছিন্নভাবে কাজ করতে পারে সেই সক্ষমতা।,Chapter 3-4
